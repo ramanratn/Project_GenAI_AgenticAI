@@ -1,0 +1,10 @@
+Customer Name: Asha Mehta
+Email: asha.mehta@example.com
+Phone: +91 98765 43210
+Complaint: Yes
+Category: Billing
+Issue: I was charged twice for my annual subscription on 12 November. The second charge is INR 4,999.
+Resolution: Support confirmed that the duplicate charge was reversed on 14 November.
+Escalation Required: No
+Supporting Document: Yes — bank statement attached
+Status: Resolved

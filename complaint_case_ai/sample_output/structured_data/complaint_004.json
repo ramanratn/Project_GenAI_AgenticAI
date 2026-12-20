@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_004.docx",
+  "processing_mode": "demo (no LLM)",
+  "extraction": {
+    "customer_name": "Mateo Alvarez",
+    "email": "mateo.alvarez@example.com",
+    "phone_number": "+91 99887 76655",
+    "complaint_category": "Account access",
+    "issue_description": "I cannot reset my password because the verification code never arrives.",
+    "resolution_provided": "Support resent the verification code and confirmed successful account access.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Resolved"
+  },
+  "customer_email": "Subject: Update on your customer support case\n\nHello Mateo Alvarez,\n\nThank you for contacting us about I cannot reset my password because the verification code never arrives.\n\nSupport resent the verification code and confirmed successful account access.\n\nPlease reply to this email if you have additional information to share.\n\nCustomer Support",
+  "case_summary": "## Case overview\nMateo Alvarez — Account access complaint.\n\n## Key issue\nI cannot reset my password because the verification code never arrives.\n\n## Action taken\nSupport resent the verification code and confirmed successful account access.\n\n## Current status\nResolved\n\n## Recommended next action\nConfirm the stated resolution with the customer."
+}

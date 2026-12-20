@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_005.pdf",
+  "processing_mode": "demo (no LLM)",
+  "extraction": {
+    "customer_name": "Devika Rao",
+    "email": "devika.rao@example.com",
+    "phone_number": "+91 90000 11122",
+    "complaint_category": "Service outage",
+    "issue_description": "The mobile banking app showed an error during a transfer on 16 December.",
+    "resolution_provided": "The transfer was confirmed as successful after review; no additional action was recorded.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": "Subject: Update on your customer support case\n\nHello Devika Rao,\n\nThank you for contacting us about The mobile banking app showed an error during a transfer on 16 December.\n\nThe transfer was confirmed as successful after review; no additional action was recorded.\n\nPlease reply to this email if you have additional information to share.\n\nCustomer Support",
+  "case_summary": "## Case overview\nDevika Rao — Service outage complaint.\n\n## Key issue\nThe mobile banking app showed an error during a transfer on 16 December.\n\n## Action taken\nThe transfer was confirmed as successful after review; no additional action was recorded.\n\n## Current status\nClosed\n\n## Recommended next action\nConfirm the stated resolution with the customer."
+}

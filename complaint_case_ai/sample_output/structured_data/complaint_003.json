@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_003.txt",
+  "processing_mode": "demo (no LLM)",
+  "extraction": {
+    "customer_name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "phone_number": "+91 91234 56780",
+    "complaint_category": "Delivery",
+    "issue_description": "The package arrived five days after the promised delivery window, and the outer box was damaged.",
+    "resolution_provided": "A replacement outer box is not available; support offered a packaging credit of INR 300.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Awaiting customer confirmation"
+  },
+  "customer_email": "Subject: Update on your customer support case\n\nHello Priya Nair,\n\nThank you for contacting us about The package arrived five days after the promised delivery window, and the outer box was damaged.\n\nA replacement outer box is not available; support offered a packaging credit of INR 300.\n\nPlease reply to this email if you have additional information to share.\n\nCustomer Support",
+  "case_summary": "## Case overview\nPriya Nair — Delivery complaint.\n\n## Key issue\nThe package arrived five days after the promised delivery window, and the outer box was damaged.\n\n## Action taken\nA replacement outer box is not available; support offered a packaging credit of INR 300.\n\n## Current status\nAwaiting customer confirmation\n\n## Recommended next action\nConfirm the stated resolution with the customer."
+}

@@ -1,0 +1,10 @@
+Customer Name: Rohan Shah
+Email: rohan.shah@example.com
+Phone: Not provided
+Complaint: Yes
+Category: Product defect
+Issue: The wireless headset disconnects from the phone every few minutes after the latest update.
+Resolution:
+Escalation Required: Yes
+Supporting Document: No
+Status: Open — engineering review requested

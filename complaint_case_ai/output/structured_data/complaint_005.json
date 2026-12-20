@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_005.pdf",
+  "processing_mode": "ollama:llama3.2:3b",
+  "extraction": {
+    "customer_name": "Devika Rao",
+    "email": "devika.rao@example.com",
+    "phone_number": "+91 90000 11122",
+    "complaint_category": "Service outage",
+    "issue_description": "The mobile banking app showed an error during a transfer on 16 December.",
+    "resolution_provided": "Yes",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Closed"
+  },
+  "customer_email": "Subject: Update on Your Mobile Banking App Issue\n\nHello Devika Rao,\n\nI am writing to inform you that your case regarding the error in the mobile banking app during a transfer on 16 December has been closed. The transfer was confirmed as successful after review, and no additional action was recorded.\n\nIf you have any further concerns or questions, please do not hesitate to contact us. We will follow up on your case to ensure that it remains resolved.\n\nThank you for bringing this issue to our attention.\n\nCustomer Support",
+  "case_summary": "**Case Overview**\nA customer complaint was filed by Devika Rao regarding a service outage issue with the mobile banking app.\n\n**Key Issue**\nThe mobile banking app showed an error during a transfer on 16 December, which caused a disruption in Devika Rao's banking services.\n\n**Action Taken**\nThe transfer was reviewed and confirmed as successful, with no additional action recorded.\n\n**Current Status**\nThe case is currently marked as \"Closed\".\n\n**Recommended Next Action**\nConsider reviewing the case to ensure that the resolution provided is satisfactory and that the customer's banking services are fully restored."
+}

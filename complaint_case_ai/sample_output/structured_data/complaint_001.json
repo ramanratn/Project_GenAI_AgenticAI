@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_001.txt",
+  "processing_mode": "demo (no LLM)",
+  "extraction": {
+    "customer_name": "Asha Mehta",
+    "email": "asha.mehta@example.com",
+    "phone_number": "+91 98765 43210",
+    "complaint_category": "Billing",
+    "issue_description": "I was charged twice for my annual subscription on 12 November. The second charge is INR 4,999.",
+    "resolution_provided": "Support confirmed that the duplicate charge was reversed on 14 November.",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Resolved"
+  },
+  "customer_email": "Subject: Update on your customer support case\n\nHello Asha Mehta,\n\nThank you for contacting us about I was charged twice for my annual subscription on 12 November. The second charge is INR 4,999.\n\nSupport confirmed that the duplicate charge was reversed on 14 November.\n\nPlease reply to this email if you have additional information to share.\n\nCustomer Support",
+  "case_summary": "## Case overview\nAsha Mehta — Billing complaint.\n\n## Key issue\nI was charged twice for my annual subscription on 12 November. The second charge is INR 4,999.\n\n## Action taken\nSupport confirmed that the duplicate charge was reversed on 14 November.\n\n## Current status\nResolved\n\n## Recommended next action\nConfirm the stated resolution with the customer."
+}

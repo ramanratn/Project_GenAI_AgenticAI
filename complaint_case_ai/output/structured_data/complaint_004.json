@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_004.docx",
+  "processing_mode": "ollama:llama3.2:3b",
+  "extraction": {
+    "customer_name": "Mateo Alvarez",
+    "email": "mateo.alvarez@example.com",
+    "phone_number": "+91 99887 76655",
+    "complaint_category": "Account access",
+    "issue_description": "I cannot reset my password because the verification code never arrives.",
+    "resolution_provided": "Yes",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": false,
+    "overall_case_status": "Resolved"
+  },
+  "customer_email": "Subject: Update on Your Account Access Issue\n\nHello Mateo Alvarez,\n\nI am writing to inform you that your account access issue has been resolved. Our team has successfully verified your account and confirmed that you have regained access.\n\nIf you have any further questions or concerns, please don't hesitate to reach out.\n\nCustomer Support",
+  "case_summary": "**Case Overview**\nA customer, Mateo Alvarez, submitted a complaint regarding issues with resetting his password due to the verification code not arriving.\n\n**Key Issue**\nThe customer reported that the verification code never arrives, preventing him from resetting his password.\n\n**Action Taken**\nSupport resent the verification code and confirmed successful account access.\n\n**Current Status**\nThe case is currently marked as \"Resolved\".\n\n**Recommended Next Action**\nConsider reviewing the process for verifying codes to ensure it is functioning correctly and providing timely resolutions for similar issues in the future."
+}

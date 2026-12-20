@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_002.txt",
+  "processing_mode": "demo (no LLM)",
+  "extraction": {
+    "customer_name": "Rohan Shah",
+    "email": "rohan.shah@example.com",
+    "phone_number": null,
+    "complaint_category": "Product defect",
+    "issue_description": "The wireless headset disconnects from the phone every few minutes after the latest update.",
+    "resolution_provided": "Escalation Required: Yes",
+    "is_complaint": true,
+    "escalation_required": true,
+    "supporting_document_available": false,
+    "overall_case_status": "Open — engineering review requested"
+  },
+  "customer_email": "Subject: Update on your customer support case\n\nHello Rohan Shah,\n\nThank you for contacting us about The wireless headset disconnects from the phone every few minutes after the latest update.\n\nEscalation Required: Yes\n\nPlease reply to this email if you have additional information to share.\n\nCustomer Support",
+  "case_summary": "## Case overview\nRohan Shah — Product defect complaint.\n\n## Key issue\nThe wireless headset disconnects from the phone every few minutes after the latest update.\n\n## Action taken\nEscalation Required: Yes\n\n## Current status\nOpen — engineering review requested\n\n## Recommended next action\nConfirm the stated resolution with the customer."
+}

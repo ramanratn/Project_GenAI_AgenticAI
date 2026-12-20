@@ -1,0 +1,10 @@
+Customer Name: Raman Ratan
+Email: ramanratn@gmail.com
+Phone: +91 9840357416
+Complaint: Yes
+Category: Delivery
+Issue: The items delivered as COD was not not in good conditon. I want to return it.
+Resolution: Delievery Executive was sent for pick up
+Escalation Required: No
+Supporting Document: Yes — Box unpacking photo or video
+Status: Resolved

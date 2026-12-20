@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_001.txt",
+  "processing_mode": "ollama:llama3.2:3b",
+  "extraction": {
+    "customer_name": "Asha Mehta",
+    "email": "ash.a.mehta@example.com",
+    "phone_number": "+91 98765 43210",
+    "complaint_category": "Billing",
+    "issue_description": "I was charged twice for my annual subscription on 12 November. The second charge is INR 4,999.",
+    "resolution_provided": "Yes",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Resolved"
+  },
+  "customer_email": "Subject: Update on Your Billing Issue\n\nHello Asha Mehta,\n\nI am writing to provide you with an update on the billing issue you reported. Our team has confirmed that the duplicate charge was reversed on 14 November.\n\nAs per our records, the issue has been resolved, and we have attached the supporting document, a bank statement, for your reference.\n\nIf you have any further questions or concerns, please do not hesitate to contact us.\n\nCustomer Support",
+  "case_summary": "**Case Overview**\nA customer, Asha Mehta, submitted a complaint regarding a duplicate charge on her annual subscription.\n\n**Key Issue**\nAsha Mehta was charged twice for her annual subscription, with the second charge being INR 4,999, on 12 November.\n\n**Action Taken**\nSupport confirmed that the duplicate charge was reversed on 14 November.\n\n**Current Status**\nThe case is currently marked as \"Resolved\".\n\n**Recommended Next Action**\nConsider reviewing the case to ensure that the duplicate charge was indeed reversed and that the customer's account is now accurate."
+}

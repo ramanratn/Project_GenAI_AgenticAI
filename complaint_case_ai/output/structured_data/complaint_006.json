@@ -1,0 +1,18 @@
+{
+  "source_file": "complaint_006.txt",
+  "processing_mode": "ollama:llama3.2:3b",
+  "extraction": {
+    "customer_name": "Raman Ratan",
+    "email": "ramanratn@gmail.com",
+    "phone_number": "+91 9840357416",
+    "complaint_category": "Delivery",
+    "issue_description": "The items delivered as COD was not in good condition. I want to return it.",
+    "resolution_provided": "Yes",
+    "is_complaint": true,
+    "escalation_required": false,
+    "supporting_document_available": true,
+    "overall_case_status": "Resolved"
+  },
+  "customer_email": "Subject: Update on Your Delivery Complaint\n\nHello Raman Ratan,\n\nI am writing to inform you that your delivery complaint has been resolved. A delivery executive was sent to pick up the items, and we have taken steps to ensure that the issue is addressed.\n\nIf you have any further concerns or questions, please don't hesitate to contact us. We appreciate your patience and understanding in this matter.\n\nCustomer Support",
+  "case_summary": "**Case Overview**\nA customer, Raman Ratan, submitted a complaint regarding an item delivered as COD that was not in good condition.\n\n**Key Issue**\nThe customer's item was not in good condition, and they want to return it.\n\n**Action Taken**\nA delivery executive was sent to pick up the item.\n\n**Current Status**\nThe case is currently marked as \"Resolved\".\n\n**Recommended Next Action**\nConsider reviewing the supporting document (box unpacking photo or video) to ensure that the resolution provided is satisfactory and that the customer's concerns have been fully addressed."
+}

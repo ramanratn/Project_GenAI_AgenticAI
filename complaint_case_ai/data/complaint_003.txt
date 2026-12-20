@@ -1,0 +1,10 @@
+Customer Name: Priya Nair
+Email: priya.nair@example.com
+Phone: +91 91234 56780
+Complaint: Yes
+Category: Delivery
+Issue: The package arrived five days after the promised delivery window, and the outer box was damaged.
+Resolution: A replacement outer box is not available; support offered a packaging credit of INR 300.
+Escalation Required: No
+Supporting Document: Yes — delivery photos attached
+Status: Awaiting customer confirmation
