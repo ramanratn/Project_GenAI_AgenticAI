@@ -92,4 +92,4 @@ sample_output/      # saved deterministic demo outputs
 
 ## Future Enhancement to this project
 
-- To obtain a API key with credits to test The live OpenAI mode.
+- To obtain an API key with credits to test the live OpenAI mode throughly.
