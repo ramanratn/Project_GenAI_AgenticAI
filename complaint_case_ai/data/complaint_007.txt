@@ -1,0 +1,10 @@
+Customer Name: Ruman
+Email: ramanratn@hotmail.com
+Phone: +91 9840357416
+Complaint: Yes
+Category: Delivery
+Issue: My order always gets delivered to a wrong address
+Resolution: Delivery boy was made aware of the address and updated area pincode
+Escalation Required: Yes
+Supporting Document: Area pincode confirmation
+Status: Resolved
