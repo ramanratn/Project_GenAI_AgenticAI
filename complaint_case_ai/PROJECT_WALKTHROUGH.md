@@ -2,7 +2,7 @@
 
 ## The problem this project solves
 
-Customer complaint records arrive as documents, which operations teams need for reusable case fields, customer-ready reply draft, and for an internal summary. This project demonstrates how to turn many documents into consistent outputs in a single batch run.
+Operations teams get customer complaint records as documents that are needed for internal summaries, reusable case fields, and customer-ready reply drafts. This project demonstrates how to turn many documents into consistent outputs in a single batch run.
 
 ## What happens to one document
 
