@@ -83,7 +83,7 @@ output/             # generated deliverables
 sample_output/      # saved deterministic demo outputs
 ```
 
-## Important limits
+## Limitations
 
 - PDF text is extracted from selectable text. Scanned PDFs need an OCR stage before LLM processing.
 - The model is instructed not to invent details, but outputs remain drafts and need human review.
