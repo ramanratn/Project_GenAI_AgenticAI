@@ -88,8 +88,4 @@ sample_output/      # saved deterministic demo outputs
 - PDF text is extracted from selectable text. Scanned PDFs need an OCR stage before LLM processing.
 - The model is instructed not to invent details, but outputs remain drafts and need human review.
 - The demo parser is intentionally simple and only recognizes labeled sample-style fields; it is not a substitute for the live LLM path.
-- The live OpenAI mode is code but not tested throughly.
-
-## Future Enhancement to this project
-
-- To obtain a API key with credits to test The live OpenAI mode.
+- 
