@@ -157,8 +157,8 @@ with st.expander("Privacy and API billing", expanded=True):
         "- **Demo mode:** Processes sample-style labeled fields locally; it does not call an LLM.\n"
         "- **Local Ollama:** Install Ollama and a model first. It uses an LLM running on local system; documents are not sent to OpenAI and there is no API charge.\n"
         "- **Live OpenAI:** Sends document text to OpenAI using the API key you enter. Your API account is billed for usage.\n"
-        "- Uploaded files and generated artifacts are held temporarily in this app session and a temporary working directory; the app does not save them to a permanent database.\n"
-        "- Use fictional or approved data."
+        "- Uploaded files and generated artifacts are held temporarily in this app session in a temporary working directory; the app does not save them to a permanent database.\n"
+        "- **Disclaimer:** Use fictional or approved data.\n"
     )
 
 uploaded_files = st.file_uploader(
